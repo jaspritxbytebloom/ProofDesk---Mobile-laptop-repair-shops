@@ -50,43 +50,43 @@ The initial implementation is designed around mobile, laptop and tablet repair w
 
 | Dashboard overview | Operations dashboard |
 |---|---|
-| ![ProofDesk dashboard overview](docs/screenshots/dashboard-overview.jpg) | ![Operations dashboard](docs/screenshots/dashboard-operations.jpg) |
+| ![ProofDesk dashboard overview](dashboard-overview.jpg) | ![Operations dashboard](dashboard-operations.jpg) |
 
 ### Customer management
 
 | Customer directory | Customer profile |
 |---|---|
-| ![Customer directory](docs/screenshots/customer-directory.jpg) | ![Customer profile](docs/screenshots/customer-profile.jpg) |
+| ![Customer directory](customer-directory.jpg) | ![Customer profile](customer-profile.jpg) |
 
 ### Repair management
 
 | Repair job list | Repair workspace |
 |---|---|
-| ![Repair job list](docs/screenshots/repair-job-list.jpg) | ![Repair workspace](docs/screenshots/repair-workspace.jpg) |
+| ![Repair job list](repair-job-list.jpg) | ![Repair workspace](repair-workspace.jpg) |
 
 | Repair plan & parts | Repair evidence gallery |
 |---|---|
-| ![Repair plan and parts](docs/screenshots/repair-plan-parts.jpg) | ![Repair evidence gallery](docs/screenshots/repair-evidence-gallery.jpg) |
+| ![Repair plan and parts](repair-plan-parts.jpg) | ![Repair evidence gallery](repair-evidence-gallery.jpg) |
 
 ### Approvals & consent
 
 | Approval management | Repair approvals & consent |
 |---|---|
-| ![Approval management](docs/screenshots/approval-management.jpg) | ![Repair approvals and consent](docs/screenshots/repair-approvals-consent.jpg) |
+| ![Approval management](approval-management.jpg) | ![Repair approvals and consent](repair-approvals-consent.jpg) |
 
 | Consent records | Customer approval page |
 |---|---|
-| ![Consent records](docs/screenshots/consent-records.jpg) | ![Customer approval page](docs/screenshots/customer-approval-page.jpg) |
+| ![Consent records](consent-records.jpg) | ![Customer approval page](customer-approval-page.jpg) |
 
 ### Repair completion & account management
 
 | Testing & QA | Handover & warranty |
 |---|---|
-| ![Repair testing and QA](docs/screenshots/repair-testing-qa.jpg) | ![Repair handover and warranty](docs/screenshots/repair-handover-warranty.jpg) |
+| ![Repair testing and QA](repair-testing-qa.jpg) | ![Repair handover and warranty](repair-handover-warranty.jpg) |
 
 | Profile settings | Reports & analytics |
 |---|---|
-| ![Profile settings](docs/screenshots/profile-settings.jpg) | ![Reports and analytics](docs/screenshots/reports-analytics.jpg) |
+| ![Profile settings](profile-settings.jpg) | ![Reports and analytics](reports-analytics.jpg) |
 
 ## Technology Stack
 
