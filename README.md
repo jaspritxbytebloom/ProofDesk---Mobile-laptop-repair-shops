@@ -46,17 +46,47 @@ The initial implementation is designed around mobile, laptop and tablet repair w
 
 ## Screenshots
 
-Screenshots are intentionally kept separate from customer evidence and runtime uploads. Add sanitized application screenshots to `docs/screenshots/` and update the image paths below when the final showcase captures are ready.
+### Dashboard & analytics
 
-| Dashboard | Repair workspace |
-| --- | --- |
-| `docs/screenshots/dashboard.png` | `docs/screenshots/repair-workspace.png` |
+| Dashboard overview | Operations dashboard |
+|---|---|
+| ![ProofDesk dashboard overview](docs/screenshots/dashboard-overview.jpg) | ![Operations dashboard](docs/screenshots/dashboard-operations.jpg) |
 
-| Customer management | Reports |
-| --- | --- |
-| `docs/screenshots/customers.png` | `docs/screenshots/reports.png` |
+### Customer management
 
-> Before publishing screenshots, remove or blur customer names, phone numbers, email addresses, device serial numbers, IMEI values, approval tokens and other identifying information.
+| Customer directory | Customer profile |
+|---|---|
+| ![Customer directory](docs/screenshots/customer-directory.jpg) | ![Customer profile](docs/screenshots/customer-profile.jpg) |
+
+### Repair management
+
+| Repair job list | Repair workspace |
+|---|---|
+| ![Repair job list](docs/screenshots/repair-job-list.jpg) | ![Repair workspace](docs/screenshots/repair-workspace.jpg) |
+
+| Repair plan & parts | Repair evidence gallery |
+|---|---|
+| ![Repair plan and parts](docs/screenshots/repair-plan-parts.jpg) | ![Repair evidence gallery](docs/screenshots/repair-evidence-gallery.jpg) |
+
+### Approvals & consent
+
+| Approval management | Repair approvals & consent |
+|---|---|
+| ![Approval management](docs/screenshots/approval-management.jpg) | ![Repair approvals and consent](docs/screenshots/repair-approvals-consent.jpg) |
+
+| Consent records | Customer approval page |
+|---|---|
+| ![Consent records](docs/screenshots/consent-records.jpg) | ![Customer approval page](docs/screenshots/customer-approval-page.jpg) |
+
+### Repair completion & account management
+
+| Testing & QA | Handover & warranty |
+|---|---|
+| ![Repair testing and QA](docs/screenshots/repair-testing-qa.jpg) | ![Repair handover and warranty](docs/screenshots/repair-handover-warranty.jpg) |
+
+| Profile settings | Reports & analytics |
+|---|---|
+| ![Profile settings](docs/screenshots/profile-settings.jpg) | ![Reports and analytics](docs/screenshots/reports-analytics.jpg) |
 
 ## Technology Stack
 
