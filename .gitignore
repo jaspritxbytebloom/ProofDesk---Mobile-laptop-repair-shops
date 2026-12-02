@@ -1,0 +1,36 @@
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+config.local.php
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# IDE and editor files
+.idea/
+.vscode/
+
+# Local database exports and backups
+*.sql.gz
+*.dump
+database/backups/
+backups/
+
+# Private repair evidence and uploaded files
+storage/evidence/*
+!storage/evidence/.gitkeep
+
+# Runtime cache
+cache/
+tmp/
+temp/
