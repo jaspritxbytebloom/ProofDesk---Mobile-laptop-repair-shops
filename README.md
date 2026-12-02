@@ -6,14 +6,12 @@
 
 A service operations and repair documentation platform for businesses that need clear job records, customer authorization, inspection evidence and accountable handovers.
 
-<p align="center">
-  <a href="https://github.com/jaspritxbytebloom/Invoice-Studio"><img src="https://img.shields.io/badge/Project-GitHub-181717?logo=github" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/PHP-8.x-777BB4?logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Responsive-Design-success" alt="Responsive design">
+<p>
+  <a href="https://github.com/jaspritxbytebloom/ProofDesk---Mobile-laptop-repair-shops"><img src="https://img.shields.io/badge/Project-ProofDesk-181717?logo=github" alt="ProofDesk on GitHub"></a>
+  <img src="https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white" alt="PHP 8.1 or newer">
+  <img src="https://img.shields.io/badge/Database-MySQL%20%7C%20MariaDB-4479A1?logo=mysql&logoColor=white" alt="MySQL and MariaDB">
+  <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-orange" alt="Frontend technologies">
 </p>
-
 
 </div>
 
@@ -23,198 +21,175 @@ A service operations and repair documentation platform for businesses that need 
 
 ProofDesk is a web-based application for managing repair and service workflows from customer intake through final handover. It brings job records, device or asset condition checks, photo evidence, estimates, customer approvals, consent records, repair activity, quality testing and warranty documentation into one workspace.
 
-The initial implementation is designed around mobile, laptop and tablet repair workflows. Its broader product direction is to support other repair and technical service businesses without turning into a general-purpose accounting or inventory system.
+The initial implementation is designed around mobile, laptop and tablet repair workflows. Its broader product direction is to support other repair and technical service businesses.
 
 ## Features
 
 | Area | Capabilities |
-| --- | --- |
+|---|---|
 | Dashboard | Operational KPIs, repair status overview, overdue work and activity visibility |
 | Customer records | Customer directory, profiles and linked job history |
 | Job intake | Customer and device details, reported issue, accessories, priority and expected completion |
 | Inspection | Structured condition checklist and intake notes |
 | Evidence | Categorized photo uploads with captions and repair-linked records |
 | Estimates & approvals | Estimates, customer approval requests, decision records and revocation workflow |
-| Consent | Versioned consent wording and acknowledgement records |
+| Consent | Consent wording and acknowledgement records |
 | Repair workflow | Technician assignment, status tracking, internal notes and parts-used records |
 | Testing & QA | Functional test checklist, pass/fail results and readiness checks |
 | Handover | Return condition, accessories, customer acknowledgement and delivery record |
 | Warranty | Warranty period, coverage and exclusions |
 | Administration | Staff accounts, role permissions, shop settings and notifications |
-| Reporting | Repair, approval, consent and operational reporting with CSV exports |
-| Audit history | Recorded operational events and administrative activity |
+| Reporting | Repair, approval, consent and operational reporting |
+| Audit history | Operational events and administrative activity |
 
 ## Screenshots
 
+The gallery below follows a two-column layout. Each image is linked using a relative path so GitHub can render it directly from this repository.
+
 ### Dashboard & analytics
 
-| Dashboard overview | Operations dashboard |
-|---|---|
-| ![ProofDesk dashboard overview](dashboard-overview.jpg) | ![Operations dashboard](dashboard-operations.jpg) |
+<table>
+<tr><th width="50%">Dashboard overview</th><th width="50%">Operations dashboard</th></tr>
+<tr>
+<td align="center"><img src="dashboard-overview.jpg" alt="ProofDesk dashboard overview" width="100%"></td>
+<td align="center"><img src="dashboard-operations.jpg" alt="ProofDesk operations dashboard" width="100%"></td>
+</tr>
+</table>
 
 ### Customer management
 
-| Customer directory | Customer profile |
-|---|---|
-| ![Customer directory](customer-directory.jpg) | ![Customer profile](customer-profile.jpg) |
+<table>
+<tr><th width="50%">Customer directory</th><th width="50%">Customer profile</th></tr>
+<tr>
+<td align="center"><img src="customer-directory.jpg" alt="ProofDesk customer directory" width="100%"></td>
+<td align="center"><img src="customer-profile.jpg" alt="ProofDesk customer profile" width="100%"></td>
+</tr>
+</table>
 
 ### Repair management
 
-| Repair job list | Repair workspace |
-|---|---|
-| ![Repair job list](repair-job-list.jpg) | ![Repair workspace](repair-workspace.jpg) |
-
-| Repair plan & parts | Repair evidence gallery |
-|---|---|
-| ![Repair plan and parts](repair-plan-parts.jpg) | ![Repair evidence gallery](repair-evidence-gallery.jpg) |
+<table>
+<tr><th width="50%">Repair job list</th><th width="50%">Repair workspace</th></tr>
+<tr>
+<td align="center"><img src="repair-job-list.jpg" alt="ProofDesk repair job list" width="100%"></td>
+<td align="center"><img src="repair-workspace.jpg" alt="ProofDesk repair workspace" width="100%"></td>
+</tr>
+<tr><th>Repair plan & parts</th><th>Repair evidence gallery</th></tr>
+<tr>
+<td align="center"><img src="repair-plan-parts.jpg" alt="ProofDesk repair plan and parts" width="100%"></td>
+<td align="center"><img src="repair-evidence-gallery.jpg" alt="ProofDesk repair evidence gallery" width="100%"></td>
+</tr>
+</table>
 
 ### Approvals & consent
 
-| Approval management | Repair approvals & consent |
-|---|---|
-| ![Approval management](approval-management.jpg) | ![Repair approvals and consent](repair-approvals-consent.jpg) |
-
-| Consent records | Customer approval page |
-|---|---|
-| ![Consent records](consent-records.jpg) | ![Customer approval page](customer-approval-page.jpg) |
+<table>
+<tr><th width="50%">Approval management</th><th width="50%">Repair approvals & consent</th></tr>
+<tr>
+<td align="center"><img src="approval-management.jpg" alt="ProofDesk approval management" width="100%"></td>
+<td align="center"><img src="repair-approvals-consent.jpg" alt="ProofDesk repair approvals and consent" width="100%"></td>
+</tr>
+<tr><th>Consent records</th><th>Customer approval page</th></tr>
+<tr>
+<td align="center"><img src="consent-records.jpg" alt="ProofDesk consent records" width="100%"></td>
+<td align="center"><img src="customer-approval-page.jpg" alt="ProofDesk customer approval page" width="100%"></td>
+</tr>
+</table>
 
 ### Repair completion & account management
 
-| Testing & QA | Handover & warranty |
-|---|---|
-| ![Repair testing and QA](repair-testing-qa.jpg) | ![Repair handover and warranty](repair-handover-warranty.jpg) |
+<table>
+<tr><th width="50%">Testing & QA</th><th width="50%">Handover & warranty</th></tr>
+<tr>
+<td align="center"><img src="repair-testing-qa.jpg" alt="ProofDesk repair testing and quality assurance" width="100%"></td>
+<td align="center"><img src="repair-handover-warranty.jpg" alt="ProofDesk repair handover and warranty" width="100%"></td>
+</tr>
+<tr><th>Profile settings</th><th>Reports & analytics</th></tr>
+<tr>
+<td align="center"><img src="profile-settings.jpg" alt="ProofDesk profile settings" width="100%"></td>
+<td align="center"><img src="reports-analytics.jpg" alt="ProofDesk reports and analytics" width="100%"></td>
+</tr>
+</table>
 
-| Profile settings | Reports & analytics |
-|---|---|
-| ![Profile settings](profile-settings.jpg) | ![Reports and analytics](reports-analytics.jpg) |
+> **Privacy notice:** Before publishing screenshots, verify that all visible names, email addresses, phone numbers, addresses, device identifiers, repair details and approval links are synthetic demonstration data. Redact any real or sensitive information.
 
 ## Technology Stack
 
 | Technology | Purpose |
-| --- | --- |
+|---|---|
 | PHP 8.1+ | Server-side application logic and routing |
 | MySQL / MariaDB | Relational data storage |
 | PDO | Database connectivity and prepared statements |
 | HTML5 | Application structure |
 | CSS3 | Responsive application styling |
 | JavaScript | Client-side interactions |
-| Apache / XAMPP | Local development and hosting environment |
+| Apache / XAMPP | Local development environment |
 
 ## Architecture Overview
 
-ProofDesk uses a server-rendered PHP application with a front controller, shared bootstrap helpers, page handlers, view templates and a relational database.
+The project documentation describes a server-rendered PHP application with a front controller, shared bootstrap helpers, page handlers, view templates and a relational database. The following paths are documented as the intended application structure; verify them against the complete source distribution before relying on them.
 
-### Application layers
-
-- **Entry point and routing:** `index.php` dispatches application pages and actions.
-- **Bootstrap and shared services:** `app/bootstrap.php` provides database access, session handling, authentication helpers, CSRF utilities, permissions and common functions.
-- **Page handlers:** `app/pages/` contains request handling and page-level application logic.
-- **Views:** `app/views/` contains rendered interfaces and shared layouts.
-- **Presentation assets:** `assets/` contains CSS, JavaScript and static images.
-- **Database:** `database/schema.sql` defines tables and relationships; `database/seed.sql` provides demonstration records.
-- **Runtime storage:** `storage/` holds uploaded evidence and avatars and must be protected from direct public access.
-
-### High-level workflow
-
-1. A staff member registers a customer and creates a service job.
-2. The intake process records the asset details, reported issue, condition inspection and available evidence.
-3. The business prepares an estimate and requests customer authorization when required.
-4. Staff perform and document the work, parts used and quality checks.
-5. The business records customer acknowledgement at handover and issues applicable warranty information.
-6. Job activity and operational records remain available for follow-up and reporting.
+- `index.php` — application entry point and routing.
+- `app/bootstrap.php` — shared bootstrap and application helpers.
+- `app/pages/` — page handlers.
+- `app/views/` — view templates and shared layouts.
+- `assets/` — CSS, JavaScript and static images.
+- `database/schema.sql` — database schema.
+- `database/seed.sql` — demonstration seed data.
+- `storage/` — runtime uploads; should not be directly publicly accessible.
 
 ## Database Overview
 
-The schema separates the main business entities into relational tables, including:
+The project documentation identifies the following principal entities: `shops`, `staff_users`, `role_permissions`, `customers`, `repair_jobs`, `repair_inspection_items`, `repair_evidence_photos`, `repair_estimates`, `approval_requests`, `consent_templates`, `consent_records`, `repair_parts_used`, `repair_testing_items`, `repair_handovers`, `repair_warranties`, `repair_activity_events`, `audit_logs`, `app_notifications` and `password_resets`.
 
-- `shops`, `staff_users` and `role_permissions`
-- `customers` and `repair_jobs`
-- `repair_inspection_items` and `repair_evidence_photos`
-- `repair_estimates` and `approval_requests`
-- `consent_templates` and `consent_records`
-- `repair_parts_used` and `repair_testing_items`
-- `repair_handovers` and `repair_warranties`
-- `repair_activity_events`, `audit_logs` and `app_notifications`
-- `password_resets`
-
-The schema uses InnoDB, foreign keys, indexes, unique constraints and shop identifiers. Application-level authorization must still verify that related records belong to the authenticated shop; the presence of `shop_id` columns alone is not a complete tenant-isolation guarantee.
+The presence of shop identifiers in a schema does not, by itself, prove tenant isolation. Every read and write must enforce authorization for the authenticated shop and the relevant related records.
 
 ## Getting Started
 
 ### Requirements
 
-- PHP 8.1 or newer
-- PHP extensions: `pdo_mysql`, `mbstring`, `fileinfo` and `session`
-- MySQL 8.0+ or MariaDB 10.4+
-- Apache with `.htaccess` support, or a correctly configured development web server
+- PHP 8.1 or newer.
+- PHP extensions: `pdo_mysql`, `mbstring`, `fileinfo` and `session`.
+- MySQL 8.0+ or MariaDB 10.4+.
+- Apache with `.htaccess` support, or an appropriately configured web server.
 
-### Local installation with XAMPP
+### Local installation
 
-1. Back up any existing database before installing or resetting.
-2. Copy the project directory into the XAMPP web root, for example `C:\xampp\htdocs\proofdesk`.
-3. Start Apache and MySQL.
-4. Configure database connection values in `config.php` or through the supported environment variables.
-5. Open `http://localhost/proofdesk/install.php` and follow the installer instructions.
-6. Open `http://localhost/proofdesk/` and sign in with a locally configured demo account.
+The source-code ZIP supplied for this README update did not include the PHP application, installer or database files. Therefore, installation commands and setup steps cannot be verified from the supplied archive. Consult the installation instructions in the complete application source before running an installer.
 
-**Important:** The installer runs schema and seed SQL. The schema includes destructive table-drop statements. Never run a fresh install or reset against a database containing data you need to keep. Use a new development database and take a backup first.
-
-### Configuration environment variables
-
-| Variable | Purpose |
-| --- | --- |
-| `DB_HOST` | Database server host |
-| `DB_PORT` | Database server port |
-| `DB_NAME` | Database name |
-| `DB_USER` | Database username |
-| `DB_PASS` | Database password |
-| `APP_URL` | Application base URL |
-| `APP_DEBUG` | Development error display setting; keep disabled in production |
-
-Do not commit real credentials or production configuration to source control.
+**Database safety:** The previously documented schema is described as containing destructive table-drop statements. Do not run schema or installer scripts against a database containing data you need. Back up first and use a separate development database.
 
 ## Security & Privacy
 
-Security controls are implemented in the application, but this repository has not been independently penetration-tested or security-certified. Review the code and deployment configuration before handling real customer information.
+This repository's documentation and screenshots do not establish that the application has passed a security audit. Before using real customer data or deploying publicly, review at minimum:
 
-Areas requiring particular care include:
-
-- Authentication, session lifecycle and account status enforcement.
-- Server-side role and permission checks for every protected action.
+- Authentication, password handling and session lifecycle.
+- Server-side authorization for every protected page and action.
+- Shop-level tenant isolation and IDOR protection.
 - CSRF protection and prepared database statements.
 - Output escaping for user-controlled content.
-- Upload validation, private storage and safe media delivery.
-- Approval-token generation, storage, expiry, revocation and rate limiting.
-- Shop-level authorization across related customer, job, staff and evidence records.
-- Installer protection, production configuration and backup/restore procedures.
+- Upload validation and private evidence-file delivery.
+- Approval-token generation, hashed storage, expiry, revocation and rate limiting.
+- Installer access, production configuration and backup/restore procedures.
 
-See [SECURITY.md](SECURITY.md) for the project security checklist. Never commit real customer records, evidence photos, database exports, credentials, private keys or live approval links.
+See [SECURITY.md](SECURITY.md). Do not commit credentials, production data, customer evidence, database dumps, private keys or live approval links.
 
 ## Project Status
 
-**Status:** Working PHP prototype undergoing security review, workflow validation and production-readiness improvements.
-
-The repository documents the current application baseline. Features and security posture should be evaluated against the actual code and deployment configuration; a feature listing is not a claim of independent verification.
+**Status:** Development-stage project showcase. The complete application source was not included in the archive used to prepare this repository documentation, so runtime behavior, installation and security have not been independently verified as part of this update.
 
 ## Roadmap
 
-- [ ] Complete shop-level relationship and authorization audit.
-- [ ] Harden public approval-token storage and lifecycle.
-- [ ] Complete evidence-upload and media-access review.
-- [ ] Validate end-to-end repair, approval, testing and handover workflows.
-- [ ] Add transactional email through a centralized email service.
-- [ ] Complete deployment, backup and restore documentation.
-- [ ] Capture sanitized product screenshots for the repository showcase.
+- [ ] Verify shop-level authorization across related records.
+- [ ] Review approval-token storage and lifecycle.
+- [ ] Review evidence upload and media access controls.
+- [ ] Test end-to-end repair, approval, testing and handover workflows.
+- [ ] Verify installation, deployment and backup documentation.
+- [ ] Publish sanitized screenshots and demonstration data.
 
-## Release Information
+## License
 
-**Current showcase version:** 1.0 prototype
-
-This is a development-stage project presentation, not a declaration of production readiness or a formally supported commercial release.
-
-## Source Code
-
-The repository contains the PHP application source, database schema, demo seed data and static assets. Review `SECURITY.md` and the installation warnings before running it.
+This project is distributed under the MIT License. See [LICENSE](LICENSE) for details. Confirm that you intend to license all included source and assets under these terms before publishing.
 
 ## Developer
 
@@ -225,8 +200,7 @@ GitHub: [@jaspritxbytebloom](https://github.com/jaspritxbytebloom)
 
 <div align="center">
 
-**ProofDesk** · Service Operations & Documentation Platform
-
+**ProofDesk** · Service Operations & Documentation Platform  
 *Every Job. Every Detail. Documented.*
 
 </div>
