@@ -6,7 +6,14 @@
 
 A service operations and repair documentation platform for businesses that need clear job records, customer authorization, inspection evidence and accountable handovers.
 
-[Overview](#overview) · [Features](#features) · [Screenshots](#screenshots) · [Technology](#technology-stack) · [Installation](#getting-started) · [Security](#security--privacy)
+<p align="center">
+  <a href="https://github.com/jaspritxbytebloom/Invoice-Studio"><img src="https://img.shields.io/badge/Project-GitHub-181717?logo=github" alt="GitHub"></a>
+  <img src="https://img.shields.io/badge/PHP-8.x-777BB4?logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Responsive-Design-success" alt="Responsive design">
+</p>
+
 
 </div>
 
